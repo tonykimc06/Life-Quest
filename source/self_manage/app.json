@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "갓티",
+    "slug": "life-quest",
+    "version": "1.0.0",
+    "icon": "./assets/images/app-icon.png",
+    "orientation": "portrait",
+    "scheme": "lifequest",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/app-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F7F8FA"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/images/app-icon.png",
+      "bundleIdentifier": "com.gatti.lifequest"
+    },
+    "android": {
+      "package": "com.gatti.lifequest",
+      "icon": "./assets/images/app-icon.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/app-icon.png",
+        "backgroundColor": "#000000"
+      },
+      "splash": {
+        "image": "./assets/images/app-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#F7F8FA"
+      }
+    },
+    "web": {
+      "favicon": "./assets/images/app-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {}
+    }
+  }
+}
